@@ -40,25 +40,22 @@ To understand JavaScript arrays, objects, functions, loops, conditional statemen
 | Skipped Question | Passed |
 | Score Calculation | Passed |
 
+
 ## Output Screenshots
 
-### 1. Quiz Question
-![Question](Output/01-Question.png)
+### 1. Quiz Questions
+![Question](output/01-Question.png/Screenshot%202026-12-03%20013559.png)
 
 ### 2. Correct Answer
-![Correct Answer](Output/02-Correct-Answer.png)
+![Correct Answer](output/02-Correct-Answer.png/Screenshot%202026-12-03%20013011.png)
 
 ### 3. Wrong Answer
-![Wrong Answer](Output/03-Wrong-Answer.png)
+![Wrong Answer](output/03-Wrong-Answer.png/Screenshot%202026-12-03%20013613.png)
 
 ### 4. Skipped Question
-![Skipped Question](Output/04-Skipped-Question.png)
+![Skipped Question](output/04-Skipped-Question.png/Screenshot%202026-12-03%20013646.png)
 
 ### 5. Final Score
-![Final Score](Output/05-Final-Score.png)
+![Final Score](output/05-Final-Score.png/Screenshot%202026-12-03%20013720.png)
 
-## Final Result
-The JavaScript quiz was successfully executed and tested in Google Chrome. The final test score was 3 out of 5.
 
-## Conclusion
-This assignment demonstrates the basic concepts of JavaScript programming and interactive user input.
